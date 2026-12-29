@@ -1,0 +1,150 @@
+{
+  "quests": [
+    {
+      "id": "q_first_step",
+      "type": "main",
+      "title": "旅人的第一步",
+      "giver": "guide",
+      "turnIn": "guide",
+      "levelReq": 1,
+      "prereq": [],
+      "objectives": [
+        { "kind": "talk", "target": "item_merchant", "count": 1 },
+        { "kind": "talk", "target": "weapon_merchant", "count": 1 }
+      ],
+      "dialog": {
+        "offer": "歡迎來到微風湖畔！先去和廣場上的兩位商人打聲招呼吧。",
+        "progress": "兩位商人就在噴水池旁邊。",
+        "complete": "認識大家了嗎？這些藥水帶在身上，出城會用得到。"
+      },
+      "rewards": { "exp": 50, "coins": 0, "skillPoints": 0, "items": [ { "id": "red_potion", "count": 5 } ] }
+    },
+    {
+      "id": "q_meadow_cleanup",
+      "type": "main",
+      "title": "草原清掃",
+      "giver": "guide",
+      "turnIn": "guide",
+      "levelReq": 2,
+      "prereq": [ "q_first_step" ],
+      "objectives": [
+        { "kind": "kill", "target": "puru", "count": 5 }
+      ],
+      "dialog": {
+        "offer": "最近城外的噗嚕越來越多，可以幫忙打倒 5 隻嗎？",
+        "progress": "噗嚕就在城外的草原上，沿著小路出城就看得到。",
+        "complete": "太好了，草原安靜多了！這是謝禮。"
+      },
+      "rewards": { "exp": 120, "coins": 150, "skillPoints": 0, "items": [] }
+    },
+    {
+      "id": "q_lucky_clover",
+      "type": "main",
+      "title": "幸運的草",
+      "giver": "item_merchant",
+      "turnIn": "item_merchant",
+      "levelReq": 1,
+      "prereq": [ "q_meadow_cleanup" ],
+      "objectives": [
+        { "kind": "collect", "target": "clover", "count": 3 }
+      ],
+      "dialog": {
+        "offer": "我想做幸運草茶，可以幫我找 3 片幸運草嗎？草原兔和綠毛蟲身上常常有。",
+        "progress": "幸運草還不夠喔，草原兔和綠毛蟲比較常掉。",
+        "complete": "就是這個香味！這些蘋果請收下。"
+      },
+      "rewards": { "exp": 200, "coins": 0, "skillPoints": 0, "items": [ { "id": "apple", "count": 10 } ] }
+    },
+    {
+      "id": "q_first_skill",
+      "type": "main",
+      "title": "第一個技能",
+      "giver": "guide",
+      "turnIn": "guide",
+      "levelReq": 1,
+      "prereq": [ "q_lucky_clover" ],
+      "objectives": [
+        { "kind": "use", "target": "flame_burst", "count": 1 }
+      ],
+      "dialog": {
+        "offer": "冒險者要會用技能。按 S 打開技能視窗學會炎爆斬，再按 F2 用一次看看。",
+        "progress": "按 S 用技能點數學會炎爆斬，然後按 F2。",
+        "complete": "很好！多用技能，戰鬥會輕鬆很多。"
+      },
+      "rewards": { "exp": 300, "coins": 0, "skillPoints": 1, "items": [] }
+    },
+    {
+      "id": "q_meadow_threat",
+      "type": "main",
+      "title": "草原的威脅",
+      "giver": "weapon_merchant",
+      "turnIn": "weapon_merchant",
+      "levelReq": 5,
+      "prereq": [ "q_first_skill" ],
+      "objectives": [
+        { "kind": "kill", "target": "boar_cub", "count": 3 },
+        { "kind": "kill", "target": "grasshopper", "count": 3 }
+      ],
+      "dialog": {
+        "offer": "草原外圍的小野豬和蚱蜢常常攻擊旅人。各打倒 3 隻，我就送你一件夾克。",
+        "progress": "小野豬和蚱蜢在離城鎮比較遠的地方。",
+        "complete": "做得好！這件夾克比棉襯衫耐打多了。"
+      },
+      "rewards": { "exp": 600, "coins": 0, "skillPoints": 0, "items": [ { "id": "jacket", "count": 1 } ] }
+    },
+    {
+      "id": "q_east_field",
+      "type": "main",
+      "title": "東方的草原",
+      "giver": "guide",
+      "turnIn": "guide",
+      "levelReq": 5,
+      "prereq": [ "q_first_skill" ],
+      "objectives": [
+        { "kind": "reach", "x": 0, "z": 0, "radius": 8, "map": "east_field", "count": 1, "label": "到達東方草原的中央" }
+      ],
+      "dialog": {
+        "offer": "出東門一直往東走，路的盡頭有一個藍色的傳送點，會通往東方草原。去草原的中央看看吧！",
+        "progress": "從東門出城一直往東走，走進藍色的傳送點就會到東方草原。",
+        "complete": "草原很大吧？那裡的小野豬和蚱蜢比城外多，出去要多帶藥水。"
+      },
+      "rewards": { "exp": 400, "coins": 150, "skillPoints": 0, "items": [] }
+    },
+    {
+      "id": "q_field_boars",
+      "type": "main",
+      "title": "野豬成群",
+      "giver": "weapon_merchant",
+      "turnIn": "weapon_merchant",
+      "levelReq": 7,
+      "prereq": [ "q_east_field", "q_meadow_threat" ],
+      "objectives": [
+        { "kind": "kill", "target": "boar_cub", "count": 8 }
+      ],
+      "dialog": {
+        "offer": "東方草原的小野豬成群結隊，把商隊的貨都撞翻了。去打倒 8 隻吧！",
+        "progress": "小野豬在東方草原偏東的地方最多。",
+        "complete": "商隊終於能安心上路了，這是他們托我轉交的謝禮。"
+      },
+      "rewards": { "exp": 1000, "coins": 300, "skillPoints": 0, "items": [] }
+    },
+    {
+      "id": "q_wolf_pack",
+      "type": "main",
+      "title": "野狼的威脅",
+      "giver": "weapon_merchant",
+      "turnIn": "weapon_merchant",
+      "levelReq": 10,
+      "prereq": [ "q_field_boars" ],
+      "objectives": [
+        { "kind": "kill", "target": "wolf", "count": 3 }
+      ],
+      "dialog": {
+        "offer": "東方草原的東北角、城外的西北角都有野狼出沒。牠們很兇，準備好了再去，打倒 3 隻就好。",
+        "progress": "野狼很強，血少的時候記得喝藥水，不行就先撤退。",
+        "complete": "連野狼都打得贏，你已經是真正的冒險者了！這把劍給你。"
+      },
+      "rewards": { "exp": 2500, "coins": 500, "skillPoints": 0, "items": [ { "id": "sword", "count": 1 } ] }
+    }
+  ]
+}

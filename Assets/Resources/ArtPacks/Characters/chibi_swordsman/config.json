@@ -1,0 +1,16 @@
+{
+  "displayName": "紅髮劍士",
+  "directions": 8,
+  "rowOrder": ["S","SW","W","NW","N","NE","E","SE"],
+  "mirror": false,
+  "pixelsPerUnit": 29,
+  "pixelArt": false,
+  "actionSpecs": [
+    { "name": "idle", "file": "idle", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 4, "fps": 4, "loop": true },
+    { "name": "walk", "file": "walk", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 8, "fps": 10, "loop": true },
+    { "name": "attack", "file": "attack", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 6, "fps": 12, "loop": false },
+    { "name": "hurt", "file": "hurt", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 3, "fps": 8, "loop": false },
+    { "name": "dead", "file": "dead", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 5, "fps": 8, "loop": false },
+    { "name": "sit", "file": "sit", "frameWidth": 112, "frameHeight": 112, "pivotX": 56, "pivotY": 104, "frames": 2, "fps": 2, "loop": true }
+  ]
+}

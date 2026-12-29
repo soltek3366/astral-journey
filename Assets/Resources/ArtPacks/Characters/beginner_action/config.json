@@ -1,0 +1,16 @@
+{
+  "displayName": "藍帽見習旅人(連續動作)",
+  "directions": 8,
+  "rowOrder": ["S","SW","W","NW","N","NE","E","SE"],
+  "mirror": false,
+  "pixelsPerUnit": 70.46,
+  "pixelArt": false,
+  "actionSpecs": [
+    { "name": "idle", "file": "idle", "frameWidth": 182, "frameHeight": 289, "pivotX": 91, "pivotY": 234, "frames": 24, "fps": 12, "loop": true },
+    { "name": "walk", "file": "walk", "frameWidth": 238, "frameHeight": 289, "pivotX": 119, "pivotY": 234, "frames": 12, "fps": 22, "loop": true },
+    { "name": "attack", "file": "attack", "frameWidth": 360, "frameHeight": 254, "pivotX": 180, "pivotY": 224, "frames": 14, "fps": 24, "loop": false },
+    { "name": "hurt", "file": "hurt", "frameWidth": 230, "frameHeight": 250, "pivotX": 115, "pivotY": 217, "frames": 2, "fps": 8, "loop": false },
+    { "name": "dead", "file": "dead", "frameWidth": 458, "frameHeight": 298, "pivotX": 229, "pivotY": 212, "frames": 4, "fps": 8, "loop": false },
+    { "name": "sit", "file": "sit", "frameWidth": 304, "frameHeight": 258, "pivotX": 152, "pivotY": 223, "frames": 5, "fps": 8, "loop": false }
+  ]
+}
