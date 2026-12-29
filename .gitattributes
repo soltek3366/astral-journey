@@ -1,0 +1,16 @@
+# 檔案原封不動存放，不要自動改換行符號
+* -text
+
+# 文字檔可以比對差異
+*.cs diff=csharp
+*.shader diff
+*.unity diff
+*.meta diff
+
+# 圖片、模型、聲音當成二進位檔
+*.fbx binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.ogg binary
+*.mp3 binary

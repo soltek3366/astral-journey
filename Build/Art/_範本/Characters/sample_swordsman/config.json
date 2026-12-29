@@ -1,0 +1,12 @@
+{
+  "displayName": "範本劍士",
+  "frameWidth": 64,
+  "frameHeight": 96,
+  "directions": 8,
+  "rowOrder": ["S","SW","W","NW","N","NE","E","SE"],
+  "worldHeight": 2.7,
+  "pivotY": 3,
+  "fps": 6,
+  "attackFps": 8,
+  "pixelArt": true
+}

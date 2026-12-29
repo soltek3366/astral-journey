@@ -1,0 +1,32 @@
+# Unity 自動產生的資料夾（打開專案時會重建）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/Recordings/
+
+# 建置出來的遊戲不放進來；只留 Build/Art（地面圖和素材範本，重新建置時要用）
+/Build/*
+!/Build/Art/
+
+# 編輯器自動產生的檔案
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.tmp
+sysinfo.txt
+crashlytics-build.properties
+
+# 系統檔案
+Thumbs.db
+desktop.ini
+.DS_Store
